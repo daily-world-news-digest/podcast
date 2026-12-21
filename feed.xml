@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <channel>
   <title>國際新聞晨報</title>
   <link>https://daily-world-news-digest.github.io/podcast/</link>
   <atom:link href="https://daily-world-news-digest.github.io/podcast/feed.xml" rel="self" type="application/rss+xml"/>
   <language>zh-tw</language>
-  <description>每兩天一期的國際新聞摘要有聲版，由 AI 依公開新聞來源產製，內容以同日電子報為準。</description>
+  <description>每兩天一集、約 15 分鐘的國際新聞播報，由 AI 依公開新聞來源產製。每集說明附各則主來源連結。</description>
   <itunes:author>國際新聞晨報</itunes:author>
   <itunes:owner><itunes:name>國際新聞晨報</itunes:name><itunes:email>shkasist+podcast@gmail.com</itunes:email></itunes:owner>
   <itunes:image href="https://daily-world-news-digest.github.io/podcast/cover.png"/>
@@ -13,6 +13,22 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>國際新聞晨報 2026-12-21（第 49 期）</title>
+    <description>由 AI 依公開新聞來源產製，內容經查核後播出。本集各則主來源：
+- 美國商務部把 10 家台灣企業與 2 名台灣人列入實體清單，指涉及先進晶片與伺服器轉運；經濟部說會查出口紀錄（中央社 Focus Taiwan，2026-12-19）https://focustaiwan.tw/business/202612190006
+- 參議院一致通過晶片出口管制法案，包括要求先進 AI 晶片定位驗證的 Chip Security Act，送眾議院；銀行委員會主席 Scott 說不確定盧特尼克說了「全部的實話」（CNBC，經 MSN，2026-12-20）https://www.msn.com/en-us/money/markets/senate-approves-ai-chip-export-control-bills-amid-nvidia-scandal-sends-to-house/ar-AA2jZe25
+- 美國參議院以 56 比 42 擋下國防授權法，差 4 票未達 60 票門檻；本月第四次在國會失敗，65 年來每年通過的紀錄可能中斷（半島電視台，2026-12-20）https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak
+- 伊朗國會以 246 比 10 通過新任油長 Bovard；冬季缺氣，週二全國政府機關停班省能源（半島電視台，2026-12-20）https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard
+- 川普對李在明說，南韓若不在貿易與軍費上達成協議，美國可能撤出駐韓美軍；並說明年要和金正恩見面（半島電視台，2026-12-19）https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit
+- 川普談晶片出口管制時稱台灣製造的晶片「中國製造」；外交部：台灣就是台灣，美國官員：對台政策沒有改變（中央社 Focus Taiwan，2026-12-19）https://focustaiwan.tw/politics/202612190008</description>
+    <content:encoded><![CDATA[<p>由 AI 依公開新聞來源產製，內容經查核後播出。本集各則主來源：</p><ul><li>美國商務部把 10 家台灣企業與 2 名台灣人列入實體清單，指涉及先進晶片與伺服器轉運；經濟部說會查出口紀錄（<a href="https://focustaiwan.tw/business/202612190006">中央社 Focus Taiwan，2026-12-19</a>）</li><li>參議院一致通過晶片出口管制法案，包括要求先進 AI 晶片定位驗證的 Chip Security Act，送眾議院；銀行委員會主席 Scott 說不確定盧特尼克說了「全部的實話」（<a href="https://www.msn.com/en-us/money/markets/senate-approves-ai-chip-export-control-bills-amid-nvidia-scandal-sends-to-house/ar-AA2jZe25">CNBC，經 MSN，2026-12-20</a>）</li><li>美國參議院以 56 比 42 擋下國防授權法，差 4 票未達 60 票門檻；本月第四次在國會失敗，65 年來每年通過的紀錄可能中斷（<a href="https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak">半島電視台，2026-12-20</a>）</li><li>伊朗國會以 246 比 10 通過新任油長 Bovard；冬季缺氣，週二全國政府機關停班省能源（<a href="https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard">半島電視台，2026-12-20</a>）</li><li>川普對李在明說，南韓若不在貿易與軍費上達成協議，美國可能撤出駐韓美軍；並說明年要和金正恩見面（<a href="https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit">半島電視台，2026-12-19</a>）</li><li>川普談晶片出口管制時稱台灣製造的晶片「中國製造」；外交部：台灣就是台灣，美國官員：對台政策沒有改變（<a href="https://focustaiwan.tw/politics/202612190008">中央社 Focus Taiwan，2026-12-19</a>）</li></ul>]]></content:encoded>
+    <enclosure url="https://github.com/daily-world-news-digest/podcast/releases/download/2026-12-21/2026-12-21.mp3" length="9671949" type="audio/mpeg"/>
+    <guid isPermaLink="false">news-digest-podcast-2026-12-21</guid>
+    <pubDate>Mon, 21 Dec 2026 13:33:30 GMT</pubDate>
+    <itunes:duration>13:26</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>國際新聞晨報 2026-12-17（第 47 期）</title>
     <description>由 AI 依公開新聞來源產製，內容以同日電子報為準。本期：
