@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>國際新聞晨報</title>
+  <link>https://daily-world-news-digest.github.io/podcast/</link>
+  <atom:link href="https://daily-world-news-digest.github.io/podcast/feed.xml" rel="self" type="application/rss+xml"/>
+  <language>zh-tw</language>
+  <description>每兩天一期的國際新聞摘要有聲版，由 AI 依公開新聞來源產製，內容以同日電子報為準。</description>
+  <itunes:author>國際新聞晨報</itunes:author>
+  <itunes:owner><itunes:name>國際新聞晨報</itunes:name><itunes:email>shkasist+podcast@gmail.com</itunes:email></itunes:owner>
+  <itunes:image href="https://daily-world-news-digest.github.io/podcast/cover.png"/>
+  <itunes:category text="News"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:block>Yes</itunes:block>
+  <itunes:type>episodic</itunes:type>
+  <item>
+    <title>國際新聞晨報 2026-12-17（第 47 期）</title>
+    <description>由 AI 依公開新聞來源產製，內容以同日電子報為準。本期：
+1. 新華社轉述：川普在晚宴上對習近平說，美國願意出口更多晶片給中國，美國對台政策沒有改變、不支持台灣領導人的看法與行動；白宮尚未發布自己的版本
+2. 烏克蘭與俄羅斯連續第二天各交換 1,000 名戰俘，兩天合計 2,000 人，少於川普先前說的 3,400 人；Witkoff 與 Kushner 在白俄羅斯邊境在場
+3. 以軍砲彈擊中聯合國駐敘利亞戈蘭據點，聯合國維和人員 4 人死亡；以色列說砲彈「inadvertently」擊中，總理下令調查
+4. 台股週二重挫 926.11 點，週三盤中一度跌逾 1,250 點後反彈、收漲 764.46 點；分析師猜測國安基金進場
+5. 路透社：輝達通知中國客戶暫停出貨數款依美國規定可賣的 AI 晶片；週二道瓊重挫、輝達創年內新低；紐約州檢察長調查董事會；盧特尼克週四作證
+6. FDA 核准 GRAIL 的 Galleri 多癌血液檢測，用於 50 歲以上、未在做疑似癌症評估的成人篩檢；公司把自費價格從 $949 降到 $799
+7. 疾管署：1 月 5 日起，公費加強型流感疫苗擴大給所有未接種的 65 歲以上民眾；上週流感急診 88,000 人次，疫情趨緩
+8. 國安局：全國軍事與海巡設施周邊有逾 630 家業者可能被中國利用從事間諜活動，已請警察與憲兵定期稽查</description>
+    <enclosure url="https://github.com/daily-world-news-digest/podcast/releases/download/2026-12-17/2026-12-17.mp3" length="16098093" type="audio/mpeg"/>
+    <guid isPermaLink="false">news-digest-podcast-2026-12-17</guid>
+    <pubDate>Mon, 21 Dec 2026 10:06:45 GMT</pubDate>
+    <itunes:duration>22:21</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+</channel>
+</rss>
